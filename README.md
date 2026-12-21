@@ -1,41 +1,16 @@
-# [CNSL.LG-PROFILES]
-### Minimalist Terminal-Themed Digital Presence
+# React + Vite
 
-A clean, high-performance vertical landing page designed with a "terminal" aesthetic. This project serves as a focused portfolio representing the intersection of web development and data processing.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
----
+Currently, two official plugins are available:
 
-## // IDENTITY
-- **Developer:** Evan Alifian
-- **Focus:** Web Development & Text Preprocessing (Python)
-- **Design:** Atomic Minimalist / Dark Terminal
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## // KEY FEATURES
-*   **Dynamic System Status:** Automatic footer status switching (`OPERATIONAL` to `STANDBY / NIGHT_MODE`) based on real-time clock (22:00 threshold).
-*   **Auto-Updating Copyright:** Dynamic year rendering using JavaScript.
-*   **Refined UI:** Subtle grid background pattern with custom Tailwind CSS integration.
-*   **Optimized Structure:** Single-file architecture designed for clarity and educational accessibility.
+## React Compiler
 
-## // TECH STACK
-*   **Frontend:** HTML5, Tailwind CSS
-*   **Logic:** JavaScript (ES6+)
-*   **Typography:** Space Mono (Google Fonts)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## // ARCHITECTURE DECISION
-To maintain simplicity for educational purposes, this project intentionally avoids complex framework overhead. It implements:
-- **Vertical Hierarchy:** Logical data flow from identity to external archives.
-- **Micro-animations:** `line-grow` CSS transitions for navigation elements.
-- **Clean Code:** Transitioned from multi-file structure to a consolidated high-efficiency layout.
+## Expanding the Oxlint configuration
 
-## // STATUS
-```json
-{
-  "status": "OPERATIONAL",
-  "learning_path": "Text Preprocessing with Python",
-  "frameworks": ["React.js", "Tailwind CSS"],
-  "standard": "Conventional Commits"
-}
-```
-
-## // LICENSE
-© 2026 Evan Alifian. Built with precision.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
