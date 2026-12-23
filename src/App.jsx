@@ -11,7 +11,7 @@ export default function App() {
       <Hero />
       <div className='px-6 pb-8'>
         <Header />
-        <div class='h-px bg-slate-100 mb-6'></div>
+        <div className='h-px bg-slate-100 mb-6'></div>
         <Techs />
         <SocialMedia />
         <Portfolio />
